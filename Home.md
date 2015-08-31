@@ -26,5 +26,6 @@ There is a long list of things yet to do, since the project is currently used as
 * Package in a more user friendly manner
 * Collect and analyze historical data in order to better predict arrival time
 * UI
+* Allow listeners to subscribe to only info or alert messages
 * ...and many more
 
